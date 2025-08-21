@@ -1,6 +1,5 @@
 https://stackoverflow.com/questions/4238345/asynchronously-wait-for-taskt-to-complete-with-timeout
-<pre>
-<code>
+<pre><code>
 var task = Task.Run(() =>
 {
     // task code
@@ -14,7 +13,6 @@ else
 {
     // timeout logic
 }
-</code>
-</pre>
+</code></pre>
 
 
